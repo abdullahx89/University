@@ -1,0 +1,132 @@
+/* ===== Login page styles ===== */
+ 
+/* 1. Full-width area with gradient, card centred inside */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 40px 20px;
+    background: linear-gradient(120deg, #102a56, #1769aa, #38a3a5);
+}
+ 
+/* 2. The white login card */
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: white;
+    padding: 35px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+ 
+.login-card h2 {
+    color: #102a56;
+    text-align: center;
+    margin-bottom: 5px;
+}
+ 
+.login-subtitle {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 20px;
+}
+ 
+/* 3. Labels and input boxes */
+.login-card label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+ 
+.login-card input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+ 
+.login-card input:focus {
+    outline: none;
+    border-color: #1769aa;
+    box-shadow: 0 0 5px rgba(23,105,170,0.3);
+}
+ 
+/* 4. Password box + Show button in one row */
+.password-row {
+    display: flex;
+    gap: 8px;
+}
+ 
+.password-row input {
+    flex: 1;
+}
+ 
+.password-row button {
+    margin-top: 6px;
+    padding: 0 16px;
+    background-color: #e6edf5;
+    color: #102a56;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+ 
+/* 5. Error messages (red text under each field) */
+.error-text {
+    color: #c0392b;
+    font-size: 14px;
+    min-height: 20px;
+    margin-top: 4px;
+}
+ 
+.login-card input.input-error {
+    border-color: #c0392b;
+}
+ 
+/* 6. Login button */
+.login-button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 14px;
+    background-color: #1769aa;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+ 
+.login-button:hover {
+    background-color: #102a56;
+}
+ 
+/* 7. Success / failure message */
+.login-message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+ 
+.login-message.success {
+    color: #2e8b57;
+}
+ 
+.login-message.fail {
+    color: #c0392b;
+}
+ 
+/* 8. Demo account note */
+.demo-note {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f4f7fb;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #666666;
+}

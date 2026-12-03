@@ -1,0 +1,334 @@
+/* Step 1: Reset default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Step 2: Style the body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Step 3: Style the header */
+.site-header {
+    background-color: #ff1313;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-header h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* Step 4: Style navigation links */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Step 5: Navigation hover effect */
+.navbar a:hover {
+    color: #ffcc66;
+    text-decoration: underline;
+}
+
+/* Step 6: Home page hero section */
+.hero {
+    background: linear-gradient(120deg, #db2f08, #b81313, #3b1111);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* Step 7: Hero text */
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+/* Step 8: Hero button */
+.hero a {
+    display: inline-block;
+    background-color: #ff2600;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero a:hover {
+    background-color: white;
+    transform: translateY(-4px);
+}
+
+/* Step 9: Intro and campus sections */
+.intro,
+.campus {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.intro h2,
+.campus h2,
+.departments h2 {
+    font-size: 32px;
+    color: #102a56;
+    margin-bottom: 20px;
+}
+
+.intro p,
+.campus p {
+    max-width: 800px;
+    margin: 15px auto;
+}
+
+/* Step 10: Images */
+.intro img,
+.campus img,
+.about-image img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 20px auto;
+}
+
+/* Step 11: Department cards */
+.departments {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.department-card {
+    flex: 1 1 250px;
+    max-width: 340px;
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+}
+
+.department-card h3 {
+    color: #1769aa;
+    margin-bottom: 15px;
+}
+
+.department-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Step 12: About page banner */
+.about-banner {
+    background: linear-gradient(120deg, #db2f08, #b81313, #3b1111);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.about-image {
+    text-align: center;
+    padding: 30px;
+}
+
+/* Step 13: About page layout */
+.content-layout {
+    display: flex;
+    gap: 30px;
+    padding: 50px 8%;
+    align-items: flex-start;
+}
+
+.main-content {
+    flex: 2;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.sidebar {
+    flex: 1;
+    background-color: #dcecff;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.main-content h2 {
+    color: #1769aa;
+    margin-bottom: 15px;
+}
+
+.main-content p {
+    margin-bottom: 25px;
+}
+
+.sidebar h3 {
+    color: #102a56;
+    margin-bottom: 15px;
+}
+
+.sidebar ul {
+    padding-left: 20px;
+}
+
+.sidebar li {
+    margin-bottom: 12px;
+}
+
+/* Step 14: Contact page sections */
+.contact-banner {
+    background: linear-gradient(120deg, #db2f08, #b81313, #3b1111);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.contact-details {
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+}
+
+.contact-details h3 {
+    color: #102a56;
+    margin-bottom: 15px;
+}
+
+.contact-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Step 15: Contact form */
+.contact-form {
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.contact-form label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Step 16: Input fields and textarea */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Step 17: Focus effect */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #1769aa;
+    box-shadow: 0 0 5px rgba(23,105,170,0.3);
+}
+
+/* Step 18: Contact button */
+.contact-form button {
+    background-color: #1769aa;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #102a56;
+}
+
+/* Step 19: Footer */
+.footer {
+    background-color: #102a56;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* Step 20: Responsive design */
+@media (max-width: 768px) {
+
+    .site-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        margin: 8px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .content-layout {
+        flex-direction: column;
+    }
+
+    .main-content,
+    .sidebar {
+        width: 100%;
+    }
+}

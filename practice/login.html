@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login - My University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+ 
+    <!-- HEADER: same as the other pages, plus a Login link -->
+    <header class="site-header">
+        <h1>My University</h1>
+        <nav class="navbar">
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+ 
+    <!-- LOGIN AREA: a card in the middle of the page -->
+    <main class="login-page">
+        <div class="login-card">
+            <h2>Student Login</h2>
+            <p class="login-subtitle">Sign in to access your student portal.</p>
+ 
+            <form id="login-form" novalidate>
+ 
+                <label for="login-email">Email Address</label>
+                <input type="email" id="login-email" placeholder="student@university.edu">
+                <p class="error-text" id="email-error"></p>
+ 
+                <label for="login-password">Password</label>
+                <div class="password-row">
+                    <input type="password" id="login-password" placeholder="Enter your password">
+                    <button type="button" id="toggle-password">Show</button>
+                </div>
+                <p class="error-text" id="password-error"></p>
+ 
+                <button type="submit" class="login-button">Login</button>
+                <p id="login-message" class="login-message"></p>
+            </form>
+ 
+            <p class="demo-note">Demo account: student@university.edu / Pass1234</p>
+        </div>
+    </main>
+ 
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Copyright 2026 My University.</p>
+    </footer>
+ 
+    <script src="login.js"></script>
+</body>
+</html>
